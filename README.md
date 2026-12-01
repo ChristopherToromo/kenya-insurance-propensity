@@ -93,6 +93,8 @@ pytest                                 # leakage, fairness, split and profit tes
 streamlit run app/streamlit_app.py     # score an individual adult
 ```
 
+**Deploying the app (Streamlit Community Cloud):** the trained model is committed in `models/`, and `app/requirements.txt` holds the app's pinned dependencies, so the app starts without downloading the survey or retraining. Deploy with main file path `app/streamlit_app.py` and Python 3.13.
+
 The raw survey file is not committed. `src/data.py` downloads it from the official source and checks its fingerprint.
 
 ## Project structure

@@ -1,6 +1,7 @@
 data/raw/*
 !data/raw/.gitkeep
-models/
+models/*
+!models/insurance_propensity.joblib
 __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/

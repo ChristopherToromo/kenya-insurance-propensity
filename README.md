@@ -1,6 +1,6 @@
 # Who in Kenya is likely to take up insurance?
 
-Only about **6% of Kenyan adults use insurance** other than NHIF, yet most adults use mobile money. This project builds a propensity model on the **FinAccess 2024 Household Survey** to find the adults most likely to buy micro-insurance. A mobile money provider and an insurer could then target a campaign instead of calling everyone.
+Only about **6% of Kenyan adults use insurance** other than SHIF/SHA, yet most adults use mobile money. This project builds a propensity model on the **FinAccess 2024 Household Survey** to find the adults most likely to buy micro-insurance. A mobile money provider and an insurer could then target a campaign instead of calling everyone.
 
 **Result:** contacting only adults whose expected value beats the contact cost means reaching **23% of people**. That finds **82% of likely buyers** with **77% fewer calls**. It turns a campaign that barely breaks even when it calls everyone into a clearly profitable one. Scaled with survey weights, about **5.3 million uninsured Kenyan adults** are above break-even.
 

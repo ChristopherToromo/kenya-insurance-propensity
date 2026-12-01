@@ -4,6 +4,8 @@ Only about **6% of Kenyan adults use insurance** other than SHIF/SHA, yet most a
 
 **Result:** contacting only adults whose expected value beats the contact cost means reaching **23% of people**. That finds **82% of likely buyers** with **77% fewer calls**. It turns a campaign that barely breaks even when it calls everyone into a clearly profitable one. Scaled with survey weights, about **5.3 million uninsured Kenyan adults** are above break-even.
 
+**Live app:** [kenya-insurance-propensity.streamlit.app](https://kenya-insurance-propensity.streamlit.app/). Describe a Kenyan adult and get their insurance propensity plus a contact or don't-contact decision.
+
 ![Profit curve](reports/figures/05_profit_curve.png)
 
 ---

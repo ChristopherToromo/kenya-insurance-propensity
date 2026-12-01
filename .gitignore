@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/.gitkeep
+models/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+.DS_Store
+data/processed/

@@ -1,0 +1,131 @@
+{
+  "dataset": {
+    "adults_interviewed": 19750,
+    "adults_represented_millions": 28.14,
+    "insured_share_weighted": 0.063,
+    "insured_share_unweighted": 0.0533
+  },
+  "eda": {
+    "by_wealth_quintile": {
+      "Fourth": 0.0707,
+      "Highest": 0.1691,
+      "Lowest": 0.0101,
+      "Middle": 0.0344,
+      "Second": 0.0193
+    },
+    "top_5_counties": {
+      "Nairobi City": 0.1203,
+      "Kiambu": 0.1201,
+      "Murang'a": 0.1125,
+      "Nyeri": 0.1003,
+      "Kirinyaga": 0.0955
+    },
+    "bottom_5_counties": {
+      "Kisumu": 0.0109,
+      "Siaya": 0.0121,
+      "Meru": 0.0133,
+      "Kilifi": 0.0143,
+      "Homabay": 0.0163
+    }
+  },
+  "split": {
+    "train": 13827,
+    "valid": 2971,
+    "test": 2952,
+    "clusters": {
+      "train": 1292,
+      "valid": 282,
+      "test": 275
+    }
+  },
+  "test_metrics": {
+    "logistic_regression": {
+      "roc_auc": 0.8881,
+      "pr_auc": 0.3868,
+      "brier": 0.0378,
+      "roc_auc_weighted": 0.8929
+    },
+    "lightgbm_calibrated": {
+      "roc_auc": 0.8987,
+      "pr_auc": 0.3957,
+      "brier": 0.0375,
+      "roc_auc_weighted": 0.9005
+    },
+    "lightgbm_trees": 332
+  },
+  "lift": {
+    "top_decile_lift": 6.383,
+    "top_10pct_capture": 0.64,
+    "top_20pct_capture": 0.78
+  },
+  "profit_test_kes": {
+    "assumptions": {
+      "cost_per_contact": 30.0,
+      "value_per_policy": 600.0
+    },
+    "expected_value_rule": {
+      "share_called": 0.226,
+      "calls": 667,
+      "conversions": 123,
+      "share_of_all_conversions": 0.82,
+      "profit": 53790.0,
+      "calls_saved_vs_everyone_pct": 77.4
+    },
+    "contact_everyone": {
+      "share_called": 1.0,
+      "calls": 2952,
+      "conversions": 150,
+      "share_of_all_conversions": 1.0,
+      "profit": 1440.0
+    },
+    "best_in_hindsight": {
+      "share_called": 0.221,
+      "calls": 652,
+      "conversions": 123,
+      "share_of_all_conversions": 0.82,
+      "profit": 54240.0
+    }
+  },
+  "auc_by_segment": {
+    "Rural": 0.906,
+    "Urban": 0.883,
+    "Female": 0.927,
+    "Male": 0.868,
+    "Wealth: Fourth": 0.892,
+    "Wealth: Highest": 0.839,
+    "Wealth: Lowest": 0.941,
+    "Wealth: Middle": 0.787,
+    "Wealth: Second": 0.909
+  },
+  "fairness_sex": {
+    "female_share_of_test_adults": 0.591,
+    "model_without_sex": {
+      "roc_auc": 0.8987,
+      "female_share_of_top20pct": 0.464
+    },
+    "model_with_sex": {
+      "roc_auc": 0.9091,
+      "female_share_of_top20pct": 0.301
+    }
+  },
+  "shap_mean_abs_top12": {
+    "county": 0.3486,
+    "has_smartphone": 0.2769,
+    "livelihood": 0.2751,
+    "commercial_bank": 0.2634,
+    "internet_frequency": 0.2469,
+    "sacco": 0.2052,
+    "wealth_quintile": 0.201,
+    "age": 0.1837,
+    "app_skill": 0.1692,
+    "marital": 0.1262,
+    "products_held": 0.1159,
+    "nssf": 0.1067
+  },
+  "national_prospects": {
+    "uninsured_adults_millions": 26.37,
+    "prospects_above_break_even_millions": 5.29,
+    "prospects_share_of_uninsured": 0.2008,
+    "note": "Scores for training respondents are in-sample; use for sizing only."
+  }
+}
